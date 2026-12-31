@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy New Year Shravani</title>
+    <style>
+
+
+        body {
+            background-color: #12001e;
+            color: #fff;
+            font-family: 'Arial', sans-serif;
+            text-align: center;
+            padding: 50px 20px;
+            overflow-x: hidden;
+        }
+        h1 {
+            color: #ff4d6d;
+            font-size: 2.5rem;
+            animation: pulse 2s infinite;
+        }
+        p {
+            font-size: 1.2rem;
+            line-height: 1.6;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .buttons {
+            margin-top: 30px;
+            position: relative;
+            height: 60px;
+        }
+        button {
+            padding: 12px 25px;
+            font-size: 1rem;
+            border-radius: 25px;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        #yes {
+            background-color: #ff4d6d;
+            color: white;
+            font-weight: bold;
+        }
+        #no {
+            position: absolute;
+            background-color: #555;
+            color: white;
+            margin-left: 20px;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+    <h1>Happy New Year Shravani! 💖</h1>
+    <p>Pichle saal tak best friends the... par is saal ne sab badal diya. Jab se tumne mujhe propose kiya, tab se zindagi aur haseen ho gayi hai.</p>
+    <p style="margin-top: 20px;">Kya tum is naye saal mein bhi mere sath aise hi rahogi?</p>
+    
+    <div class="buttons">
+        <button id="yes" onclick="alert('I love you! Best year ever ❤️')">Haan, hamesha!</button>
+        <button id="no" onmouseover="moveButton()">Sochne do</button>
+    </div>
+
+
+    <script>
+        function moveButton() {
+            var x = Math.random() * 200 - 100;
+            var y = Math.random() * 100 - 50;
+            document.getElementById('no').style.transform = `translate(${x}px, ${y}px)`;
+        }
+    </script>
+</body>
+</html>
+
